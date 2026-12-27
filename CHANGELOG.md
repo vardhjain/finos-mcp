@@ -5,7 +5,11 @@
 ## 0.3.3 — release candidate (not published)
 
 - Refresh AIGF to the v3 upstream snapshot and preserve readable risk/control
-  type labels with both v2 and v3 configuration keys.
+  type labels with both v2 and v3 configuration keys. The snapshot includes the
+  expanded human approval control (MI-24), whose upstream text recommends
+  third-party packages this project has not reviewed.
+
+- Move the container image from Python 3.14 to 3.15.
 
 - Refresh the vendored CDM primary schema and Rune samples to 7.14.0 and the
   legacy schema and samples to 6.35.0, with regenerated SHA-256 provenance.
