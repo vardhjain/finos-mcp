@@ -37,6 +37,16 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
             git diff --cached --stat -- ':!**/SOURCE.json' | tail -40 > /tmp/stat.txt
           fi
+      # docs/tools.md names the vendored commit, and CI fails if it is stale. Regenerate it
+      # only after deciding that content changed, so a new commit SHA alone opens no PR.
+      - name: Regenerate the tool reference
+        id: tool_reference
+        if: steps.diff.outputs.changed == 'true'
+        continue-on-error: true
+        run: |
+          uv run python -m finos_mcp_evals.toolref
+          git add docs/tools.md
+          git diff --cached --stat -- ':!**/SOURCE.json' | tail -40 > /tmp/stat.txt
       # A changed upstream may invalidate our pinned tests. Keep the failure visible but
       # still create a reviewable sync PR containing the new upstream content.
       - name: Run the parser and drift tests against the new content
@@ -92,6 +102,11 @@ jobs:
         if: steps.diff.outputs.changed == 'true' && steps.drift_tests.outcome == 'failure'
         run: |
           echo "::error::Upstream changed: review the vendor sync PR and update fixtures before merging."
+          exit 1
+      - name: Fail if the tool reference could not be regenerated
+        if: always() && steps.diff.outputs.changed == 'true' && steps.tool_reference.outcome == 'failure'
+        run: |
+          echo "::error::docs/tools.md was not regenerated: run 'uv run python -m finos_mcp_evals.toolref' on the vendor sync PR."
           exit 1
 
   # The resync above re-fetches the CDM versions already vendored, so it cannot notice a new
