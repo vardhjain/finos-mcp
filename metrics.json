@@ -1,6 +1,6 @@
 {
   "agent": {},
-  "commit": "93e95163296b13f37ed62b1e20f1ec9c92ad6cf2",
+  "commit": "662ead74aa8f18983a76d685355b9222b5206213",
   "exposure": {
     "aigf.controls": 25,
     "aigf.crosswalk_refs": 763,
@@ -22,154 +22,154 @@
     "resources_total": 14,
     "tools_total": 29
   },
-  "generated_at": "2026-11-06T19:21:55+00:00",
+  "generated_at": "2026-12-27T00:31:27+00:00",
   "latency_detail": {
     "aigf.find_by_external_reference": {
       "budget_p95": 10.0,
-      "mean": 1.626,
+      "mean": 1.054,
       "n": 100,
-      "p50": 1.622,
-      "p95": 1.678,
-      "p99": 1.754
+      "p50": 1.049,
+      "p95": 1.079,
+      "p99": 1.206
     },
     "aigf.get_control": {
       "budget_p95": 10.0,
-      "mean": 1.332,
+      "mean": 0.932,
       "n": 100,
-      "p50": 1.326,
-      "p95": 1.379,
-      "p99": 1.431
+      "p50": 0.92,
+      "p95": 0.943,
+      "p99": 1.034
     },
     "aigf.get_risk": {
       "budget_p95": 10.0,
-      "mean": 2.132,
+      "mean": 1.473,
       "n": 100,
-      "p50": 2.127,
-      "p95": 2.242,
-      "p99": 2.327
+      "p50": 1.467,
+      "p95": 1.512,
+      "p99": 1.574
     },
     "aigf.list_risks": {
       "budget_p95": 10.0,
-      "mean": 2.016,
+      "mean": 1.411,
       "n": 100,
-      "p50": 2.002,
-      "p95": 2.085,
-      "p99": 2.162
+      "p50": 1.405,
+      "p95": 1.448,
+      "p99": 1.505
     },
     "aigf.map_risks_to_controls": {
       "budget_p95": 10.0,
-      "mean": 1.974,
+      "mean": 1.39,
       "n": 100,
-      "p50": 1.974,
-      "p95": 2.045,
-      "p99": 2.073
+      "p50": 1.369,
+      "p95": 1.467,
+      "p99": 1.885
     },
     "aigf.search_framework": {
       "budget_p95": 25.0,
-      "mean": 3.087,
+      "mean": 2.221,
       "n": 100,
-      "p50": 3.075,
-      "p95": 3.223,
-      "p99": 3.472
+      "p50": 2.21,
+      "p95": 2.291,
+      "p99": 2.369
     },
     "aigf.search_status": {
       "budget_p95": 5.0,
-      "mean": 0.607,
+      "mean": 0.386,
       "n": 100,
-      "p50": 0.606,
-      "p95": 0.622,
-      "p99": 0.737
+      "p50": 0.383,
+      "p95": 0.411,
+      "p99": 0.483
     },
     "cdm.describe_type": {
       "budget_p95": 5.0,
-      "mean": 1.235,
+      "mean": 0.875,
       "n": 100,
-      "p50": 1.222,
-      "p95": 1.297,
-      "p99": 1.376
+      "p50": 0.865,
+      "p95": 0.903,
+      "p99": 1.006
     },
     "cdm.explain_event": {
       "budget_p95": 10.0,
-      "mean": 0.808,
+      "mean": 0.612,
       "n": 100,
-      "p50": 0.797,
-      "p95": 0.864,
-      "p99": 0.936
+      "p50": 0.609,
+      "p95": 0.635,
+      "p99": 0.716
     },
     "cdm.list_types": {
       "budget_p95": 10.0,
-      "mean": 6.18,
+      "mean": 4.67,
       "n": 100,
-      "p50": 5.447,
-      "p95": 6.345,
-      "p99": 6.407
+      "p50": 4.028,
+      "p95": 4.633,
+      "p99": 4.702
     },
     "cdm.search_types": {
       "budget_p95": 25.0,
-      "mean": 3.036,
+      "mean": 2.58,
       "n": 100,
-      "p50": 3.026,
-      "p95": 3.106,
-      "p99": 3.221
+      "p50": 2.572,
+      "p95": 2.6,
+      "p99": 2.721
     },
     "cdm.validate_object": {
       "budget_p95": 150.0,
-      "mean": 36.953,
+      "mean": 25.125,
       "n": 100,
-      "p50": 36.935,
-      "p95": 37.72,
-      "p99": 38.082
+      "p50": 25.077,
+      "p95": 25.45,
+      "p99": 26.442
     },
     "fdc3.get_context_schema": {
       "budget_p95": 5.0,
-      "mean": 1.071,
+      "mean": 0.776,
       "n": 100,
-      "p50": 1.065,
-      "p95": 1.116,
-      "p99": 1.215
+      "p50": 0.77,
+      "p95": 0.863,
+      "p99": 0.879
     },
     "fdc3.list_intents": {
       "budget_p95": 10.0,
-      "mean": 2.07,
+      "mean": 1.513,
       "n": 100,
-      "p50": 2.057,
-      "p95": 2.181,
-      "p99": 2.241
+      "p50": 1.508,
+      "p95": 1.544,
+      "p99": 1.63
     },
     "fdc3.suggest_intent": {
       "budget_p95": 10.0,
-      "mean": 1.544,
+      "mean": 1.204,
       "n": 100,
-      "p50": 1.536,
-      "p95": 1.604,
-      "p99": 1.697
+      "p50": 1.195,
+      "p95": 1.227,
+      "p99": 1.347
     },
     "fdc3.validate_context": {
       "budget_p95": 10.0,
-      "mean": 0.781,
+      "mean": 0.577,
       "n": 100,
-      "p50": 0.77,
-      "p95": 0.843,
-      "p99": 0.922
+      "p50": 0.599,
+      "p95": 0.634,
+      "p99": 0.736
     }
   },
   "latency_ms_p95": {
-    "aigf.find_by_external_reference": 1.678,
-    "aigf.get_control": 1.379,
-    "aigf.get_risk": 2.242,
-    "aigf.list_risks": 2.085,
-    "aigf.map_risks_to_controls": 2.045,
-    "aigf.search_framework": 3.223,
-    "aigf.search_status": 0.622,
-    "cdm.describe_type": 1.297,
-    "cdm.explain_event": 0.864,
-    "cdm.list_types": 6.345,
-    "cdm.search_types": 3.106,
-    "cdm.validate_object": 37.72,
-    "fdc3.get_context_schema": 1.116,
-    "fdc3.list_intents": 2.181,
-    "fdc3.suggest_intent": 1.604,
-    "fdc3.validate_context": 0.843
+    "aigf.find_by_external_reference": 1.079,
+    "aigf.get_control": 0.943,
+    "aigf.get_risk": 1.512,
+    "aigf.list_risks": 1.448,
+    "aigf.map_risks_to_controls": 1.467,
+    "aigf.search_framework": 2.291,
+    "aigf.search_status": 0.411,
+    "cdm.describe_type": 0.903,
+    "cdm.explain_event": 0.635,
+    "cdm.list_types": 4.633,
+    "cdm.search_types": 2.6,
+    "cdm.validate_object": 25.45,
+    "fdc3.get_context_schema": 0.863,
+    "fdc3.list_intents": 1.544,
+    "fdc3.suggest_intent": 1.227,
+    "fdc3.validate_context": 0.634
   },
   "offline_evals": {
     "by_server": {
