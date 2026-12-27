@@ -4,7 +4,7 @@ Generated from the live servers by `uv run python -m finos_mcp_evals.toolref`. E
 
 ## finos-mcp-aigf
 
-FINOS AI Governance Framework v3 — upstream `finos/ai-governance-framework@main` (67b8c3257695). Exposes: controls=25, crosswalk_refs=763, reference_entries=967, reference_frameworks=13, risk_control_edges=94, risks=24.
+FINOS AI Governance Framework v3 — upstream `finos/ai-governance-framework@main` (55234c4c9f43). Exposes: controls=25, crosswalk_refs=763, reference_entries=967, reference_frameworks=13, risk_control_edges=94, risks=24.
 
 ### Tools
 
