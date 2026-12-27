@@ -7,8 +7,11 @@
 - Refresh AIGF to the v3 upstream snapshot and preserve readable risk/control
   type labels with both v2 and v3 configuration keys.
 
-- Refresh the vendored CDM primary schema and Rune samples to 7.9.0 and the
-  legacy schema and samples to 6.32.0, with regenerated SHA-256 provenance.
+- Refresh the vendored CDM primary schema and Rune samples to 7.14.0 and the
+  legacy schema and samples to 6.35.0, with regenerated SHA-256 provenance.
+  CDM 7.14.0 adds 65 enum values (60 settlement rate options, four floating rate
+  indices and one inflation index), removes none, shortens the descriptions of
+  existing settlement rate options, and corrects `Qualify_FullReturn`.
   Published v0.3.2 packages and Registry records retain CDM 7.8.0 / 6.30.0.
 
 ## 0.3.2 — 2026-10-26
