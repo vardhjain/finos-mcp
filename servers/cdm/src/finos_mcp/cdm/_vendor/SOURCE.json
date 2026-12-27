@@ -1,17 +1,17 @@
 {
   "upstream_repo": "finos/common-domain-model",
-  "ref": "7.9.0",
-  "commit_sha": "0f1f99aef829c23910476981bb91256544cb8569",
-  "version": "7.9.0",
-  "fetched_at": "2026-12-21T13:43:18+00:00",
+  "ref": "7.14.0",
+  "commit_sha": "3b0632474e802d07fb51b1cd4d621ff7130b9939",
+  "version": "7.14.0",
+  "fetched_at": "2026-12-27T06:33:15+00:00",
   "license": "Community-Spec-1.0",
   "license_url": "https://github.com/finos/common-domain-model/blob/master/LICENSE.md",
-  "notes": "cdm-json-schema-7.9.0.zip from Maven Central, bundled into _vendor/schemas/cdm-json-schema-7.9.0.json (primary version=7.9.0, one JSON file holding every *.schema.json member keyed by filename, instead of one file per schema); cdm-json-schema-6.32.0.zip also vendored the same way to _vendor/schemas/cdm-json-schema-6.32.0.json so legacy-format samples can be validated against a schema of matching vintage; samples from tags 7.9.0 (Rune JSON) and 6.32.0 (legacy JSON); qualify.json and root_types.json extracted from .rosetta sources",
+  "notes": "cdm-json-schema-7.14.0.zip from Maven Central, bundled into _vendor/schemas/cdm-json-schema-7.14.0.json (primary version=7.14.0, one JSON file holding every *.schema.json member keyed by filename, instead of one file per schema); cdm-json-schema-6.35.0.zip also vendored the same way to _vendor/schemas/cdm-json-schema-6.35.0.json so legacy-format samples can be validated against a schema of matching vintage; samples from tags 7.14.0 (Rune JSON) and 6.35.0 (legacy JSON); qualify.json and root_types.json extracted from .rosetta sources",
   "files": {
     "choice_types.json": "e11fbb0709e83140652680eea2754a48f57d45e63f677086453d48eb353f775b",
-    "qualify.json": "6493d2f778c5baee6ef5194bb3b81b83e53b39afe090dad392f08f52e6da209b",
+    "qualify.json": "8f1e5f890a2dc2cc1266fff657d79efd59941c820f9de7c187e57c2e29b89bd4",
     "root_types.json": "eae1d67ae4db1b985f171931ec32f4dff74ae558ce55cf09a5757836a78c5b37",
-    "rosetta/event-qualification-func.rosetta": "5a9ebebe0e10ee97ada6490c43ec70d6520a3c1cadc2401b5a2f1d936eab8fef",
+    "rosetta/event-qualification-func.rosetta": "7a67272b714b603bb3fab2781399795e82ef8502789d9ceecb06ad7c80999605",
     "samples/legacy/allocation__allocation-func-output.json": "85ef96277ba58a2d6b389c6910b12f5504e391855cfd5f25e7b1930e8a4da167",
     "samples/legacy/clearing__clearing-func-output.json": "d94eb85abbdbe83914adc6e1690b2b035e981735af6a593a4a6e9b08c4e88210",
     "samples/legacy/compression__compression-func-output.json": "6b1dde419bd528dadad6dcf22f7945c1af5e8b1a0b46dfde4db6653f0e6b8c1f",
@@ -52,7 +52,7 @@
     "samples/rune/quantity-change__increase-equity-swap-existing-trade-lot-func-output.json": "d774a52fe96c6245b6381a526edcbe374bd4200fad2b8031c329e9a2fc332ece",
     "samples/rune/quantity-change__increase-equity-swap-func-output.json": "06ea468c3704c989f292b0119ce24db07ddf977b2e59c8f70225c481747a1a57",
     "samples/rune/stock-split__stock-split-equity-swap-func-output.json": "d4c6fca511857f1a52771780186472505146f96f6cb52f3aa3aa902da359448d",
-    "schemas/cdm-json-schema-6.32.0.json": "3bb6fbd530ac7dfda716394b29cd3727955f23085efb98faaec8b846f89deaa8",
-    "schemas/cdm-json-schema-7.9.0.json": "fa4730282205992c95ddbefd86a4ef67bd7060cebfa59032a2a3e8349d581c94"
+    "schemas/cdm-json-schema-6.35.0.json": "acdaa7d3407447872ef51e223e5680c477a558d29bb556417c3507bc2176b74c",
+    "schemas/cdm-json-schema-7.14.0.json": "6f352ea7c69bb850abbc91a51f5ff25aad7240d472f50462b5392ffadcbbca3a"
   }
 }
