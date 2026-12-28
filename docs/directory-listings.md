@@ -3,8 +3,8 @@
 Maintainer notes for how to help developers **discover** the independent
 FINOS MCP project. Last reviewed: **6 November 2026**.
 
-The v0.3.3 release candidate is not published. Installation and public Registry
-links below intentionally refer to the verified v0.3.2 release.
+v0.3.3 is published on PyPI, GitHub Releases and GHCR. The public Registry links
+below intentionally refer to v0.3.2, the latest verified Registry version.
 
 **Ownership and affiliation:** The packages belong to
 [`vardhjain/finos-mcp`](https://github.com/vardhjain/finos-mcp).
@@ -104,23 +104,23 @@ is resolved. Do not submit a duplicate listing or provision hosting.
 > `uvx`; self-hosted Streamable HTTP and Docker are optional.
 > Not affiliated with or endorsed by FINOS.
 
-**Published v0.3.2 facts (reference for future profile edits):**
+**Published v0.3.3 facts (reference for future profile edits):**
 
 | Glama snapshot | Correct information |
 |---|---|
 | 23 AIGF risks / 23 controls | **24 risks / 25 controls** in the current vendored framework |
-| CDM 7.7.0-era information, 1,142 types | Primary CDM **7.8.0**, **767 types and 1,143 JSON schemas**, with CDM 6.30.0 legacy schemas also supported. Don't confuse schema and type counts. |
+| CDM 7.7.0-era information, 1,142 types | Primary CDM **7.14.0**, **767 types and 1,143 JSON schemas**, with CDM 6.35.0 legacy schemas also supported. Don't confuse schema and type counts. |
 | Remote badge | Correct as remote-capable; local stdio via `uvx` remains available. No project-operated public endpoint is implied. |
-| Published project version 0.2.6 | Latest public version is **0.3.2**. Later `main` changes are not necessarily on PyPI. |
+| Published project version 0.2.6 | Latest public version is **0.3.3**. Later `main` changes are not necessarily on PyPI. |
 | AIGF-only first impression | Repo contains **three separate MCP servers**: `finos-mcp-aigf`, `finos-mcp-cdm`, and `finos-mcp-fdc3`. The core package is a library, not a fourth server. |
 | Claim that paid evaluations run nightly | Paid LLM evaluation is **manual opt-in**, not scheduled. Offline checks run in CI. |
 
 **Recommended verified setup:**
 
 ```bash
-uvx --python 3.12 'finos-mcp-aigf==0.3.2'
-uvx --python 3.12 'finos-mcp-cdm==0.3.2'
-uvx --python 3.12 'finos-mcp-fdc3==0.3.2'
+uvx --python 3.12 'finos-mcp-aigf==0.3.3'
+uvx --python 3.12 'finos-mcp-cdm==0.3.3'
+uvx --python 3.12 'finos-mcp-fdc3==0.3.3'
 ```
 
 Users normally configure **one** relevant server rather than starting
@@ -131,7 +131,7 @@ all three simultaneously. Prefer the
 **Evidence:**
 [README / standards counts](https://github.com/vardhjain/finos-mcp/blob/main/README.md),
 [generated tool reference](tools.md),
-[public v0.3.2 release](https://github.com/vardhjain/finos-mcp/releases/tag/v0.3.2),
+[public v0.3.3 release](https://github.com/vardhjain/finos-mcp/releases/tag/v0.3.3),
 [CI](https://github.com/vardhjain/finos-mcp/actions/workflows/ci.yml),
 [release guide](https://github.com/vardhjain/finos-mcp/blob/main/RELEASING.md).
 
@@ -182,13 +182,13 @@ review, updated publishing guards and explicit owner approval.
 ## Directory-ready short descriptions (drafts, not submitted)
 
 **Project:** Independently maintained, read-only Python MCP servers for FINOS
-AI governance, CDM 7.8.0 trade schemas and FDC3 desktop intents.
+AI governance, CDM 7.14.0 trade schemas and FDC3 desktop intents.
 Offline vendor-pinned standards, citations, tests and local `uvx` setup.
 
 **AIGF:** Look up FINOS AI Governance Framework risks and controls with
 published identifiers, crosswalks, citations and offline search.
 
-**CDM:** Explore CDM 7.8.0 types and validate trade JSON in Rune and legacy
+**CDM:** Explore CDM 7.14.0 types and validate trade JSON in Rune and legacy
 formats; errors include precise document paths.
 
 **FDC3:** Browse FDC3 context schemas and intents, validate contexts and
@@ -207,6 +207,5 @@ other systems.
 
 The official MCP Registry is complete for AIGF, CDM and FDC3 v0.3.2, and the
 Glama classification question is resolved. No directory action is required.
-Prepare and review v0.3.3 separately; publishing PyPI, GHCR, a GitHub Release,
-and new Registry versions requires explicit release approval. Do not describe
-the candidate as published or change live install examples before verification.
+Publishing the v0.3.3 Registry entries requires separate explicit approval; see the
+release guide. Do not describe them as published before verification.

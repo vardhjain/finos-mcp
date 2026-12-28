@@ -129,31 +129,31 @@ wheels = [
 
 [[package]]
 name = "finos-mcp-aigf"
-version = "0.3.2"
+version = "0.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "finos-mcp-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9d/8b/604e283e136a1fa9150a2306bcbb21bda816488741a1d3b953e9666714a1/finos_mcp_aigf-0.3.2.tar.gz", hash = "sha256:f50321cd13d8284583ddd26a5af3236d6cda4efc8955df768543a9fc3280a587", size = 225760, upload-time = "2026-10-26T06:17:51.229Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/a6/46c27de0602953c93ce56479eb2fabefce91ea45fa608ebc81585defb2d1/finos_mcp_aigf-0.3.3.tar.gz", hash = "sha256:e800c26a9dfd837867468291290d30f226e3b77228753dee3244acf51af318f1", size = 230038, upload-time = "2026-12-28T04:39:21.005Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/32/58/a1650f20eedbd2a6af559d98842ad33f9008015140dcfc12f6a105fe4467/finos_mcp_aigf-0.3.2-py3-none-any.whl", hash = "sha256:e2234a5a764b34e6eb922093151d8f58d7f8f517871019120e8cde349ac4ed99", size = 279773, upload-time = "2026-10-26T06:17:49.978Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/6f/95ba48102d2bec0b59f148a315c6d48ea6ac8ccbcc2104c2e4f508860274/finos_mcp_aigf-0.3.3-py3-none-any.whl", hash = "sha256:4f19d2feb49c107291c0c0f32bfb7cc0c1c63f951b37a9565c0fbd638e2daa05", size = 283691, upload-time = "2026-12-28T04:39:18.919Z" },
 ]
 
 [[package]]
 name = "finos-mcp-cdm"
-version = "0.3.2"
+version = "0.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "finos-mcp-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4d/5a/811363c7c6b33ab58dacf7c5aae5919dceca414a33c46f889ef0d3c5a68f/finos_mcp_cdm-0.3.2.tar.gz", hash = "sha256:8326cd425ffd3dcdf8056b73d7706cf330f373cd3ee8bc5dceed1d227fcccc8c", size = 726106, upload-time = "2026-10-26T06:17:42.998Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2f/68/94d19fd681f75c1f5a8e89deb753e8cf7c5c6e59a03e3f769b871e01a1df/finos_mcp_cdm-0.3.3.tar.gz", hash = "sha256:a4d66af389501ec242ea895509543b6d6513ecf0606229791b554a485cf57759", size = 721123, upload-time = "2026-12-28T04:39:33.67Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cd/c3/155a52dca94db8261f88f444b3b1bbb610336240ed4166ba3424976628b0/finos_mcp_cdm-0.3.2-py3-none-any.whl", hash = "sha256:a6c03756f84cc9410fe118d3cdaa47e04cdab6d7c231219f66039f3a4938db3d", size = 770033, upload-time = "2026-10-26T06:17:41.489Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/f8/a46e2bd066f867fae8fa4eefc2fe8d4d1fd8de280cd3f105469084114ac8/finos_mcp_cdm-0.3.3-py3-none-any.whl", hash = "sha256:725e9f1d4ab90641e3c02bc46ed01f8dcdb41527dcf2907d59a08add982922b9", size = 764918, upload-time = "2026-12-28T04:39:32.289Z" },
 ]
 
 [[package]]
 name = "finos-mcp-core"
-version = "0.3.2"
+version = "0.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bm25s" },
@@ -166,26 +166,26 @@ dependencies = [
     { name = "rapidfuzz" },
     { name = "referencing" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2e/ab/b5a082a85511746ca2ab13b774d075927afbfc1436ecfe6adbcd4ba19fa9/finos_mcp_core-0.3.2.tar.gz", hash = "sha256:9eed96806860010152b232db8b4f1764fba1ffe83d28a35ba5a879a3b40c6bc4", size = 35028, upload-time = "2026-10-26T06:17:42.591Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f3/a4/92d72485a20f31fa8d0c2c01e407f051e05ef86c5f0f09750c94d80a4eb0/finos_mcp_core-0.3.3.tar.gz", hash = "sha256:e64ae623060c15b4958a2f6fa8e38931a06ef953c9ac1612d741c2ee44bc52da", size = 35029, upload-time = "2026-12-28T04:39:15.262Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/30/9d/dbc08b73ad07e36e5cf22ec5c68a85b383aaccd615f20f7c5e71e6d2dd6f/finos_mcp_core-0.3.2-py3-none-any.whl", hash = "sha256:656c0cf8da2aae447c9db6efd95a3128430c16d87bd12cb6685e38cfc702c8ad", size = 30342, upload-time = "2026-10-26T06:17:41.318Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/32/3acd0150b9ca36e82a5c546fdc65582631a655826ca538066e96bb31be9e/finos_mcp_core-0.3.3-py3-none-any.whl", hash = "sha256:f605e357d10abc7372df769118277a5711e9f77c944a792c23c937b9e46154ea", size = 30340, upload-time = "2026-12-28T04:39:14.232Z" },
 ]
 
 [[package]]
 name = "finos-mcp-fdc3"
-version = "0.3.2"
+version = "0.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "finos-mcp-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b8/7c/2e4494a699bb03d309b2a97adfff194e405bbf9e46033f971bb41a854a8e/finos_mcp_fdc3-0.3.2.tar.gz", hash = "sha256:985c4cc17f74599141cb4f0aad1af6589ec727c215fe703b1f23da7dd4c620bf", size = 49315, upload-time = "2026-10-26T06:17:52.486Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/40/178c124e17bd5d1f67947ba2139b3466f2e133ed4e6552ff53cc4971f87a/finos_mcp_fdc3-0.3.3.tar.gz", hash = "sha256:f8966c409edbcb0cb61b17b3b6ea6014efd2e0a090b61a7b75f25cce22d6d538", size = 49315, upload-time = "2026-12-28T04:39:14.353Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/69/2c/1b4a0bd797cf6d32491b7038adcad992ca155e4a514826354e35d80210e3/finos_mcp_fdc3-0.3.2-py3-none-any.whl", hash = "sha256:a9518828d0c86c7f343dde782003566b7738abe0eafb58e22d93641b7af211de", size = 68248, upload-time = "2026-10-26T06:17:51.168Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/7a/7e4bf65fcf642f6e6e57c40fcc44c9a93bdd53036829a3a3d88eea62665a/finos_mcp_fdc3-0.3.3-py3-none-any.whl", hash = "sha256:145b1aec0f0a81b122ccbef5203eec01e1ffaecbe97851bd3fe403620db042b8", size = 68243, upload-time = "2026-12-28T04:39:13.279Z" },
 ]
 
 [[package]]
 name = "finos-reference-plugin-runtime"
-version = "0.1.1"
+version = "0.1.2"
 source = { virtual = "." }
 dependencies = [
     { name = "finos-mcp-aigf" },
@@ -195,9 +195,9 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "finos-mcp-aigf", specifier = "==0.3.2" },
-    { name = "finos-mcp-cdm", specifier = "==0.3.2" },
-    { name = "finos-mcp-fdc3", specifier = "==0.3.2" },
+    { name = "finos-mcp-aigf", specifier = "==0.3.3" },
+    { name = "finos-mcp-cdm", specifier = "==0.3.3" },
+    { name = "finos-mcp-fdc3", specifier = "==0.3.3" },
 ]
 
 [[package]]

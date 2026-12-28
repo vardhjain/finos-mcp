@@ -10,7 +10,7 @@ standards, so an agent can query them without being able to change anything.
 | `finos-mcp-fdc3` (FDC3) | 19 standard intents, 28 context types and intent suggestions | [FDC3 listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.2) |
 
 These are **three independent local stdio servers**, not hosted remote
-endpoints. All packages are released at **v0.3.2** and require Python 3.12+.
+endpoints. All packages are released at **v0.3.3** and require Python 3.12+.
 
 ## Pick a question to try
 
@@ -38,9 +38,9 @@ Install [uv](https://docs.astral.sh/uv/) and choose the **one server** you
 need. In [Claude Code](https://code.claude.com/docs/en/mcp), run one line:
 
 ```bash
-claude mcp add --scope user finos-aigf -- uvx --python 3.12 finos-mcp-aigf==0.3.2
-claude mcp add --scope user finos-cdm -- uvx --python 3.12 finos-mcp-cdm==0.3.2
-claude mcp add --scope user finos-fdc3 -- uvx --python 3.12 finos-mcp-fdc3==0.3.2
+claude mcp add --scope user finos-aigf -- uvx --python 3.12 finos-mcp-aigf==0.3.3
+claude mcp add --scope user finos-cdm -- uvx --python 3.12 finos-mcp-cdm==0.3.3
+claude mcp add --scope user finos-fdc3 -- uvx --python 3.12 finos-mcp-fdc3==0.3.3
 ```
 
 Then run `claude mcp list` and ask the assistant to call a tool:
@@ -57,7 +57,7 @@ The standard packages run locally and require no API key or paid model service
 (the assistant/client itself may have separate access requirements).
 
 To check installation **without an MCP client**, run
-`uvx --python 3.12 finos-mcp-aigf==0.3.2 --help`. Running a stdio
+`uvx --python 3.12 finos-mcp-aigf==0.3.3 --help`. Running a stdio
 server without `--help` simply waits for an MCP client connection.
 
 A self-hosted Docker/HTTP alternative is explained in the

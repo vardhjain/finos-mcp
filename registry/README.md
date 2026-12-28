@@ -8,7 +8,7 @@ a fourth server.
 
 The manifests follow the official
 [server.json schema](https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json)
-and describe **candidate PyPI v0.3.3** and `uvx`. They are not published. All three MCP Registry
+and describe **published PyPI v0.3.3** and `uvx`. They are not yet published to the Registry. All three MCP Registry
 entries at **v0.3.2** are published and independently verified through the public API.
 
 ## Upstream JSON Schema checks in CI
@@ -93,7 +93,7 @@ with the read-only
 [`pypi-ownership-audit` workflow](../.github/workflows/pypi-ownership-audit.yml)
 before starting any Registry publication workflow. This
 workflow can be run manually from GitHub Actions and checks all three live
-PyPI v0.3.2 package descriptions without authenticating or publishing.
+PyPI v0.3.3 package descriptions without authenticating or publishing.
 
 **Verified 2026-10-26:** the read-only [live PyPI audit run](https://github.com/vardhjain/finos-mcp/actions/runs/40280037055)
 reported `PASS` for `finos-mcp-aigf==0.3.2`,
@@ -164,11 +164,11 @@ CLI reference: [`mcp-publisher validate`](https://github.com/modelcontextprotoco
 
 ## Checklist for future new-version publication
 
-1. Candidate manifests target v0.3.3. After an approved PyPI release, confirm
+1. Candidate manifests target v0.3.3, which is on PyPI. Confirm
    all three public v0.3.3 package descriptions and matching ownership markers.
    Run the offline manifest tests before publication.
 2. Run the read-only `pypi-ownership-audit` workflow, or
-   `python scripts/check_pypi_mcp_ownership.py --version 0.3.2`, and require **PASS for
+   `python scripts/check_pypi_mcp_ownership.py --version 0.3.3`, and require **PASS for
    AIGF, CDM, and FDC3** against the *public* PyPI descriptions.
 3. Run the latest official `mcp-publisher validate` for all three
    manifests. Confirm GitHub namespace ownership and current policies.
@@ -193,11 +193,10 @@ Official sources:
 ## v0.3.3 preparation
 
 The three `server.json` files are now candidate manifests for v0.3.3, not proof
-of publication. Public v0.3.2 records above remain the verified installation
-source. **Do not publish directly from a PR, merge, or tag.**
+of Registry publication. The public Registry records above are still v0.3.2. **Do not publish directly from a PR, merge, or tag.**
 
 After explicit approval and verified public PyPI v0.3.3 packages, the guarded
 workflow requires `PUBLISH MCP REGISTRY v0.3.3` and an exact current-main SHA
 matching the v0.3.3 release tag, plus successful CI. Live PyPI ownership checks
 run on manual dispatch; PR validation checks candidate metadata without requiring
-an unpublished PyPI version. Existing Registry versions are never overwritten.
+a Registry entry. Existing Registry versions are never overwritten.

@@ -21,8 +21,7 @@ Omit `--fast` for a paced terminal presentation. To generate
 terminal recorder installed, run `vhs examples/demo.tape`.
 
 **Historical snapshot:** The transcript below was captured with CDM 7.7.0
-before the v0.3.1 release. Current `main` bundles **CDM 7.14.0** and published v0.3.2
-bundles CDM 7.8.0, so current validator messages may differ from the example below.
+before the v0.3.1 release. Published v0.3.3 bundles **CDM 7.14.0**, so current validator messages may differ from the example below.
 The live demo script is still run on every CI pull request and uploads
 `demo-transcript.txt` in the metrics artifact; follow the commands above to
 produce a fresh transcript. For simpler, currently tested examples, see

@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-## 0.3.3 — release candidate (not published)
+## 0.3.3 — 2026-12-28
 
 - Refresh AIGF to the v3 upstream snapshot and preserve readable risk/control
   type labels with both v2 and v3 configuration keys. The snapshot includes the

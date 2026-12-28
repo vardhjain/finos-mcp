@@ -13,7 +13,7 @@ PACKAGES = {
     "finos-cdm": "finos-mcp-cdm",
     "finos-fdc3": "finos-mcp-fdc3",
 }
-PIN = "0.3.2"
+PIN = "0.3.3"
 
 
 def load(path: Path) -> dict:
