@@ -5,8 +5,8 @@ virtualenv and a working directory *outside* the repository. It imports the
 installed MCP SDK, not local FINOS workspace packages. No model or API key.
 
 Usage:
-  python -I scripts/verify_published_stdio.py aigf 0.3.2 /venv/bin/finos-mcp-aigf
-  python -I scripts/verify_published_stdio.py aigf 0.3.2 uvx --python 3.12 finos-mcp-aigf==0.3.2
+  python -I scripts/verify_published_stdio.py aigf 0.3.3 /venv/bin/finos-mcp-aigf
+  python -I scripts/verify_published_stdio.py aigf 0.3.3 uvx --python 3.12 finos-mcp-aigf==0.3.3
 """
 
 from __future__ import annotations

@@ -20,10 +20,10 @@
 | Understand a trade field or validate CDM JSON | **CDM** | [CDM example](docs/use-cases.md#2-understand-a-cdm-trade-type) |
 | Find the right desktop intent for a financial instrument | **FDC3** | [FDC3 example](docs/use-cases.md#3-find-an-fdc3-action-for-a-selected-instrument) |
 
-**Official MCP Registry (published v0.3.2):**
-[AIGF](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-aigf/versions/0.3.2) ·
-[CDM](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-cdm/versions/0.3.2) ·
-[FDC3](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.2).
+**Official MCP Registry (published v0.3.3):**
+[AIGF](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-aigf/versions/0.3.3) ·
+[CDM](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-cdm/versions/0.3.3) ·
+[FDC3](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.3).
 All three are **local stdio** packages, not public hosted endpoints.
 
 **Claude Code and Codex plugins:** A community-maintained plugin can bundle all three
@@ -36,9 +36,9 @@ and [uv](https://docs.astral.sh/uv/) installed, run **one** of the following
 commands for the standard you need:
 
 ```bash
-claude mcp add --scope user finos-aigf -- uvx --python 3.12 finos-mcp-aigf==0.3.2
-claude mcp add --scope user finos-cdm -- uvx --python 3.12 finos-mcp-cdm==0.3.2
-claude mcp add --scope user finos-fdc3 -- uvx --python 3.12 finos-mcp-fdc3==0.3.2
+claude mcp add --scope user finos-aigf -- uvx --python 3.12 finos-mcp-aigf==0.3.3
+claude mcp add --scope user finos-cdm -- uvx --python 3.12 finos-mcp-cdm==0.3.3
+claude mcp add --scope user finos-fdc3 -- uvx --python 3.12 finos-mcp-fdc3==0.3.3
 ```
 
 Run `claude mcp list` and then ask your assistant to use `get_control`
@@ -103,7 +103,7 @@ database to set up.
 copy-paste, version-pinned configurations for Claude Desktop, Claude Code,
 VS Code and GitHub Copilot. It also covers Windows and macOS setup, verifying
 a real tool call, and troubleshooting. The quick-start examples below pin
-the **published, end-to-end-tested v0.3.2** packages.
+the **published, end-to-end-tested v0.3.3** packages.
 
 **Claude Desktop or Claude Code.** Add this to your MCP configuration
 ([full example](examples/claude_desktop_config.json)) and restart:
@@ -111,7 +111,7 @@ the **published, end-to-end-tested v0.3.2** packages.
 ```json
 {
   "mcpServers": {
-    "finos-aigf": { "command": "uvx", "args": ["--python", "3.12", "finos-mcp-aigf==0.3.2"] }
+    "finos-aigf": { "command": "uvx", "args": ["--python", "3.12", "finos-mcp-aigf==0.3.3"] }
   }
 }
 ```
@@ -120,10 +120,10 @@ the **published, end-to-end-tested v0.3.2** packages.
 
 ```bash
 # talk over stdin/stdout, the way desktop assistants connect
-uvx --python 3.12 finos-mcp-aigf==0.3.2
+uvx --python 3.12 finos-mcp-aigf==0.3.3
 
 # or serve HTTP on localhost (self-hosted, not a public hosted service)
-uvx --python 3.12 finos-mcp-aigf==0.3.2 --transport streamable-http --port 8000
+uvx --python 3.12 finos-mcp-aigf==0.3.3 --transport streamable-http --port 8000
 ```
 
 **As a container.** It needs no writable disk and no extra privileges:
@@ -131,7 +131,7 @@ uvx --python 3.12 finos-mcp-aigf==0.3.2 --transport streamable-http --port 8000
 ```bash
 docker run --rm -p 8000:8000 --read-only --cap-drop ALL \
   -e FINOS_MCP_ALLOWED_HOSTS='localhost:*,127.0.0.1:*' \
-  ghcr.io/vardhjain/finos-mcp:v0.3.2
+  ghcr.io/vardhjain/finos-mcp:v0.3.3
 ```
 
 The allowed-hosts setting makes the server refuse requests that arrive under any other host
