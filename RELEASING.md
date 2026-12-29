@@ -1,6 +1,6 @@
 # Releasing FINOS MCP
 
-## v0.3.3 — published on 2026-12-28; Registry update pending
+## v0.3.3 — published on 2026-12-28; Registry on 2026-12-29
 
 All four PyPI packages, the
 [GitHub Release](https://github.com/vardhjain/finos-mcp/releases/tag/v0.3.3) and the
@@ -10,20 +10,19 @@ multi-architecture GHCR image are published from commit
 passed on Python 3.12 and 3.14. **Do not rerun the v0.3.3 publishing workflow or
 recreate its tag.** Install recipes, examples and the plugin now use 0.3.3.
 
-The official MCP Registry entries are still v0.3.2. New Registry records require
-separate explicit owner approval through `publish-mcp-registry.yml` with
-`PUBLISH MCP REGISTRY v0.3.3`. That workflow requires current `main` to be the
-exact v0.3.3 tag commit, so dispatch it **before** merging anything after the tag.
-If `main` has already moved, review a change to that guard first.
+All three official MCP Registry entries were [published at v0.3.3](https://github.com/vardhjain/finos-mcp/actions/runs/52428339490)
+on 2026-12-29 (UTC) and verified active through the public API. **Do not rerun that batch.**
+For future versions, `publish-mcp-registry.yml` requires current `main` to be the
+exact release tag commit, so dispatch it after the packages are verified and **before**
+merging anything after the tag. It still needs separate explicit owner approval.
 
-Read-only verification, before and after Registry publication respectively:
+Read-only verification of the public packages and Registry entries:
 
 ```bash
 python scripts/check_pypi_mcp_ownership.py --version 0.3.3
 python scripts/check_registry_discoverability.py --version 0.3.3
 ```
 
-Registry links and the listing audit stay on 0.3.2 until the new records are verified.
 Never rerun an immutable version after partial publication without inspection.
 
 > **v0.3.2 completed on 2026-10-26.** All four PyPI packages, the

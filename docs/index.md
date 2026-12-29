@@ -3,11 +3,11 @@
 Typed, **read-only** [MCP](https://modelcontextprotocol.io) servers for three FINOS data
 standards, so an agent can query them without being able to change anything.
 
-| Server | What it exposes | Official MCP Registry (v0.3.2) |
+| Server | What it exposes | Official MCP Registry (v0.3.3) |
 |---|---|---|
-| `finos-mcp-aigf` (AI Governance Framework) | 24 risks, 25 controls, traceable references and crosswalks | [AIGF listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-aigf/versions/0.3.2) |
-| `finos-mcp-cdm` (Common Domain Model) | 767 CDM types, 1,143 JSON schemas, Rune/legacy trade validation | [CDM listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-cdm/versions/0.3.2) |
-| `finos-mcp-fdc3` (FDC3) | 19 standard intents, 28 context types and intent suggestions | [FDC3 listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.2) |
+| `finos-mcp-aigf` (AI Governance Framework) | 24 risks, 25 controls, traceable references and crosswalks | [AIGF listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-aigf/versions/0.3.3) |
+| `finos-mcp-cdm` (Common Domain Model) | 767 CDM types, 1,143 JSON schemas, Rune/legacy trade validation | [CDM listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-cdm/versions/0.3.3) |
+| `finos-mcp-fdc3` (FDC3) | 19 standard intents, 28 context types and intent suggestions | [FDC3 listing](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.3) |
 
 These are **three independent local stdio servers**, not hosted remote
 endpoints. All packages are released at **v0.3.3** and require Python 3.12+.

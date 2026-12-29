@@ -3,8 +3,8 @@
 Maintainer notes for how to help developers **discover** the independent
 FINOS MCP project. Last reviewed: **6 November 2026**.
 
-v0.3.3 is published on PyPI, GitHub Releases and GHCR. The public Registry links
-below intentionally refer to v0.3.2, the latest verified Registry version.
+v0.3.3 is published on PyPI, GitHub Releases and GHCR. The three official
+MCP Registry entries are also v0.3.3.
 
 **Ownership and affiliation:** The packages belong to
 [`vardhjain/finos-mcp`](https://github.com/vardhjain/finos-mcp).
@@ -44,7 +44,7 @@ is implied by merging this documentation.
 | Directory | Current situation | Next step |
 |---|---|---|
 | [Glama](https://glama.ai/mcp/servers/vardhjain/finos-mcp) | Already indexed and already claimed. Glama support confirmed that **Remote means remote-capable**, including deployment through Glama hosting; it does **not** mean this project operates a public endpoint. | Classification resolved: leave the label and `glama.json` unchanged. Its embedded README now describes all three servers; the generated overview may still emphasize AIGF. No duplicate entry, hosting purchase, or classification follow-up is needed. |
-| [Official MCP Registry](https://registry.modelcontextprotocol.io/) | **All three v0.3.2 servers published and independently verified active** with local `stdio` packages. | No resubmission needed. Keep metadata accurate and perform read-only discoverability checks after future changes. |
+| [Official MCP Registry](https://registry.modelcontextprotocol.io/) | **All three v0.3.3 servers published and independently verified active** with local `stdio` packages. | No resubmission needed. Keep metadata accurate and perform read-only discoverability checks after future changes. |
 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Community list accepts open GitHub servers but its PR bot currently expects a valid Glama listing and score badge; the PR queue is long. | Consider a standards/data category entry **after** the Glama details are corrected; no unsolicited PR now. |
 | [mcpnav](https://mcpnav.dev/submit/) | Aggregates the official MCP Registry and community awesome lists, with no direct submission route. | Expect it to discover the project *through* the official Registry or awesome list. |
 | [PulseMCP](https://www.pulsemcp.com/submit) | New submissions and edits are **paused** (notice dated September 3, 2026). | Don't submit while paused. It recommends official Registry publication first. |
@@ -143,22 +143,22 @@ declaration.
 ## Official MCP Registry — published and independently verified
 
 These are **three independent, active public Registry entries** at version
-`0.3.2`. The fourth package, `finos-mcp-core`, is a shared dependency
+`0.3.3`. The fourth package, `finos-mcp-core`, is a shared dependency
 and **not** another MCP server.
 
 | Official Registry server | PyPI distribution | Transport | Public record |
 |---|---|---|---|
-| `io.github.vardhjain/finos-mcp-aigf` | `finos-mcp-aigf==0.3.2` | Local stdio | [AIGF](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-aigf/versions/0.3.2) |
-| `io.github.vardhjain/finos-mcp-cdm` | `finos-mcp-cdm==0.3.2` | Local stdio | [CDM](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-cdm/versions/0.3.2) |
-| `io.github.vardhjain/finos-mcp-fdc3` | `finos-mcp-fdc3==0.3.2` | Local stdio | [FDC3](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.2) |
+| `io.github.vardhjain/finos-mcp-aigf` | `finos-mcp-aigf==0.3.3` | Local stdio | [AIGF](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-aigf/versions/0.3.3) |
+| `io.github.vardhjain/finos-mcp-cdm` | `finos-mcp-cdm==0.3.3` | Local stdio | [CDM](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-cdm/versions/0.3.3) |
+| `io.github.vardhjain/finos-mcp-fdc3` | `finos-mcp-fdc3==0.3.3` | Local stdio | [FDC3](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.vardhjain%2Ffinos-mcp-fdc3/versions/0.3.3) |
 
-The [owner-triggered Registry publishing run](https://github.com/vardhjain/finos-mcp/actions/runs/40389712353)
+The [owner-triggered Registry publishing run](https://github.com/vardhjain/finos-mcp/actions/runs/52428339490)
 successfully authenticated using GitHub Actions OIDC and published AIGF,
-CDM and FDC3 on **2026-10-26**. An independent
-[read-only public Registry API audit](https://github.com/vardhjain/finos-mcp/actions/runs/40390604767)
+CDM and FDC3 on **2026-12-29** (UTC). An independent
+[read-only public Registry API audit](https://github.com/vardhjain/finos-mcp/actions/runs/52428524448)
 returned PASS for the three active listings and exact PyPI package versions,
 transport type and repository. The
-[public PyPI marker audit](https://github.com/vardhjain/finos-mcp/actions/runs/40280037055)
+[public PyPI marker audit](https://github.com/vardhjain/finos-mcp/actions/runs/52428463691)
 also passed all three.
 
 The Registry records point to installable local stdio packages; this
@@ -175,7 +175,7 @@ To check public listings without logging in, run:
 python scripts/check_registry_discoverability.py
 ```
 
-**Do not rerun the v0.3.2 publication batch.** The guarded workflow
+**Do not rerun the v0.3.3 publication batch.** The guarded workflow
 rejects existing Registry versions. Future versions require separate
 review, updated publishing guards and explicit owner approval.
 
@@ -205,7 +205,6 @@ other systems.
 
 ## Next owner action
 
-The official MCP Registry is complete for AIGF, CDM and FDC3 v0.3.2, and the
+The official MCP Registry is complete for AIGF, CDM and FDC3 v0.3.3, and the
 Glama classification question is resolved. No directory action is required.
-Publishing the v0.3.3 Registry entries requires separate explicit approval; see the
-release guide. Do not describe them as published before verification.
+Future Registry versions require separate explicit approval; see the release guide.
